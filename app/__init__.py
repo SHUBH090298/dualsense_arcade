@@ -1,0 +1,1 @@
+"""DualBeat Arcade application package."""

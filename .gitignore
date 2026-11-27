@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- DualBeat Arcade ----
+# Personal runtime data: settings, recordings, replays, synth cache
+generated/cache/*
+generated/recordings/*
+generated/performances/*
+generated/*.json
+generated/*.txt
+!generated/**/.gitkeep
+# Local tooling
+.claude/
